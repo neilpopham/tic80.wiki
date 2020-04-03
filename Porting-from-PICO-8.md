@@ -58,7 +58,7 @@ The following will convert a TIC80 map file into a p8 file with map data called 
 
 `> php convert.php myfile.map`
 
-## PHP script to merge all required files into one lua file
+## PHP script to merge all required files into one LUA file
 
 https://github.com/neilpopham/tic80/blob/master/merge-requires.php
 
@@ -76,7 +76,7 @@ A new file called myfile.merged.lua will be created.
 
 https://github.com/neilpopham/tic80/blob/master/projects/gunslugs/pico8.lua
 
-**Please note:** much of that code has been taken from here: https://github.com/musurca/pico2tic
+**Please note:** Much of that code has been taken from here: https://github.com/musurca/pico2tic
 
 Some function calls just need mapping to an inbuilt LUA function.
 
@@ -117,4 +117,4 @@ The required functions can be found below.
 
 This allows you to use `camera()`, `spr()`, `pset()`, `circfill()` and `rectfill()` as you would in PICO-8.
 
-Add other drawing functions as required. If the TIC80 function has the same name as the PICO-8 function you may need to take the `spr` approach above. If not, you can take the simpler `pset` approach above. 
+Add other drawing functions as required. If the TIC80 function has the same name as the PICO-8 function you may need to take the `spr` approach above. If not, you can take the simpler `pset` approach. 
