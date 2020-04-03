@@ -1,6 +1,4 @@
-# Porting from PICO-8 to TIC80
-
-### PHP Script to convert PICO-8 __map__ and __gff__ data to TIC80 equivalents, and to convert TIC80 .map files to PICO-8 __map__ data 
+## PHP Script to convert PICO-8 __map__ and __gff__ data to TIC80 equivalents, and to convert TIC80 .map files to PICO-8 __map__ data 
 
 https://github.com/neilpopham/pico8/blob/master/tests/convert.php
 
@@ -50,7 +48,7 @@ The sprite flag data is output as a table, which can be used with some bespoke T
 
 **Please note:** These functions can be found in the following file which is discussed below: https://github.com/neilpopham/tic80/blob/master/projects/gunslugs/pico8.lua
 
-### PHP script to merge all required files into one lua file
+## PHP script to merge all required files into one lua file
 
 https://github.com/neilpopham/tic80/blob/master/merge-requires.php
 
@@ -64,7 +62,7 @@ The following will parse myfile.lua for any use of `require` and replace the lin
 
 A new file called myfile.merged.lua will be created.
 
-### LUA functions to handle PICO-8 API calls
+## LUA functions to handle PICO-8 API calls
 
 https://github.com/neilpopham/tic80/blob/master/projects/gunslugs/pico8.lua
 
@@ -82,7 +80,7 @@ Some functions need to be created from scratch
 
 `function mid(a,b,c) t={a,b,c} table.sort(t) return t[2] end`
 
-### Camera
+## Camera
 
 https://github.com/neilpopham/tic80/blob/master/projects/gunslugs/camera.lua
 
