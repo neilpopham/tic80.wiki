@@ -2,17 +2,21 @@
 
 https://github.com/neilpopham/pico8/blob/master/tests/convert.php
 
+### From PICO-8 to TIC80
+
 **Usage**
 
-The following will output myfile.map and myfile.gff files.
+The following will output myfile.p8.map and myfile.p8.gff files.
 
 `> php convert.php myfile.p8`
 
-The map data myfile.map can be imported into your TIC80 cart.
+The map data myfile.p8.map can be imported into your TIC80 cart.
 
-`> import myfile.map`
+`> import myfile.p8.map`
 
 The sprite flag data is output as a table, which can be used with some bespoke TIC80 functions to mimic PICO-8's functionality.
+
+**Please note:** These functions can be found in the following file which is discussed below: https://github.com/neilpopham/tic80/blob/master/projects/gunslugs/pico8.lua
 
     -- __gff__ data
     local sprf={0,3,1,1,1}
@@ -46,7 +50,13 @@ The sprite flag data is output as a table, which can be used with some bespoke T
       end
     end
 
-**Please note:** These functions can be found in the following file which is discussed below: https://github.com/neilpopham/tic80/blob/master/projects/gunslugs/pico8.lua
+### From TIC80 to PICO-8
+
+**Usage**
+
+The following will convert a TIC80 map file into a p8 file with map data called myfile.map.p8.
+
+`> php convert.php myfile.map`
 
 ## PHP script to merge all required files into one lua file
 
